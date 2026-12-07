@@ -4,7 +4,7 @@ My personal portfolio site, built with plain HTML and CSS and styled in a minima
 
 **Live site:** https://alicialiu9.github.io
 
-![Screenshot of the site](homepage.png)
+![Screenshot of the site](images/homepage.png)
 
 ## What's on it
 - About me
