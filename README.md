@@ -1,0 +1,22 @@
+# Alicia Liu - Personal Website
+
+My personal portfolio site, built with plain HTML and CSS and styled in a minimal black-and-white look.
+
+**Live site:** https://alicialiu9.github.io
+
+![Screenshot of the site](screenshot.png)
+
+## What's on it
+- About me
+- Portfolio of projects
+- Contact links (email, LinkedIn, GitHub)
+
+## Run locally
+1. Clone the repo:
+   git clone https://github.com/alicialiu9/alicialiu9.github.io.git
+2. Open `index.html` in your browser.
+
+## Built with
+- HTML
+- CSS
+- Inter font (Google Fonts)
